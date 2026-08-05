@@ -1,0 +1,22 @@
+body{
+    blackground-color: antiquewhite
+    color:#d460a7
+}
+hi{
+    color:rbg(220, 206, 7)
+}
+li{
+    color: #1dc2b7
+}
+p{
+    color: rbg(133, 17, 67)
+}
+body{
+    font-family:'Courier new', Courier, monospace
+}
+.mercado{
+    text-decoration:line-throungh;
+    color:gray;
+    cursor:pointer;
+
+}
